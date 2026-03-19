@@ -1,8 +1,10 @@
 <div class="grid grid-cols-3 gap-8 w-3/4 mx-auto" id="slots">
-  <div class="h-40 w-full bg-white p-4" data-controller="slot-spinner" data-slot-spinner-number-value="<%= value %>">
-    <% spin.values.each do |value| %>
+  <% spin.values.each do |value| %>
+    <div class="h-40 w-full bg-white p-4 overflow-y-scroll" data-controller="slot-spinner" data-slot-spinner-number-value="<%= value %>">
       <%= image_tag "ruby.png", class: "w-full object-cover " %>
-    <% end %>
-  </div>
-
+      <%= image_tag "cherries.png", class: "w-full object-cover " %>
+      <%= image_tag "pineapple.png", class: "w-full object-cover " %>
+    </div>
+  <% end %>
 </div>
+
